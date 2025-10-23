@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:portfolio/home/home_page.dart';
+import 'package:portfolio/exam/exam_page.dart';
 
 void main() {
-  runApp(const MaterialApp(home: HomePage()));
+  runApp(
+    const MaterialApp(debugShowCheckedModeBanner: false, home: ExamPage()),
+  );
 }
